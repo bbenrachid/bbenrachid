@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohamed
 
-<!--
-**bbenrachid/bbenrachid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Engineering student at ENSA Al Hoceima, Morocco. I like building things with data — right now I'm learning how to turn messy data into something useful, and later I want to work in AI.
 
-Here are some ideas to get you started:
+## Things I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Telco Customer Churn** — I took a messy CSV of telecom customers, put it into a MariaDB database (3 tables), and trained a model to predict which customers would leave. It gets it right 73.8% of the time.
+https://github.com/bbenrachid/telco-customer-churn
+
+**Aguamesa** — a daily 3D pouring game on Reddit, built for a hackathon with two teammates. I handle the server side, the Reddit integration, and the daily content.
+https://github.com/Nassimegha/Aguamesa
+
+## What I use
+
+Python, SQL (MariaDB / MySQL), C, Git, Linux
+
+## Right now
+
+Looking for a summer 2027 internship in data or AI, in Morocco. And starting Data Mining next semester.
